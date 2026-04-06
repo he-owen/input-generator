@@ -1,0 +1,12 @@
+[project]
+name = "input-generator"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pytest",
+    "hypothesis",
+    "pytest-html",
+]
+
+[tool.pytest.ini_options]
+addopts = "-s --html=reports/pytest_html/index.html --self-contained-html"
